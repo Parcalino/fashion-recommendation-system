@@ -18,3 +18,8 @@ python -m streamlit run app.py
 ## Streamlit Community Cloud
 
 Bu klasörü ayrı GitHub deposunun köküne yükle. Streamlit Community Cloud'da depoyu ve `main` dalını seçip giriş dosyasını `app.py` olarak ayarla, ardından Deploy'a bas. Katalog görsellerini de göstermek için `women fashion/` klasörünü depoya ekle.
+
+
+## Streamlit App
+
+[Open the live app](https://fashion-recommendation-system-pbqernffuxpmwsftzzdjzo.streamlit.app/)
